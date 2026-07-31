@@ -1,0 +1,10 @@
+{
+  "name": "securevault/php-project",
+  "description": "SecureVault PHP application",
+  "type": "project",
+  "require": {
+    "php": "^8.1"
+  },
+  "minimum-stability": "stable",
+  "license": "MIT"
+}
